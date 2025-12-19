@@ -12,7 +12,7 @@ struct platform_data_t;
 
 
 
-#define TFM_PERIPHERAL_STD_UART     (0)
+#define TFM_PERIPHERAL_STD_UART     (8)
 #define TFM_PERIPHERAL_TIMER0       (0)
 #define TFM_PERIPHERAL_FPGA_IO      (0)
 
