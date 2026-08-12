@@ -80,7 +80,9 @@ const struct mpu_armv8m_region_cfg_t region_cfg_init_s[] = {
     FLOW_CTRL_MPU_I_CH_R0,
 #endif /* FLOW_CONTROL */
   },
-#if  (!defined(MCUBOOT_PRIMARY_ONLY) && !defined(MCUBOOT_OVERWRITE_ONLY))
+#if  (!defined(MCUBOOT_PRIMARY_ONLY) && \
+      !defined(MCUBOOT_OVERWRITE_ONLY) && \
+      (FLASH_AREA_SCRATCH_SIZE > 0))
   /* Region 1: Allows RW access for scratch area */
   {
     1,
